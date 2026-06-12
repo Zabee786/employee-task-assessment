@@ -1,0 +1,25 @@
+# Backend
+backend/target/
+*.class
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/package-lock.json
+frontend/coverage/
+frontend/.vite/
+
+# JaCoCo Coverage Reports
+backend/jacoco.exec
+backend/site/
+backend/**/jacoco/
+backend/**/jacoco-report/
+backend/**/surefire-reports/
+backend/**/failsafe-reports/
+
+.env
+*.env
+application-local.properties
+.idea/
+.vscode/
+.DS_Store

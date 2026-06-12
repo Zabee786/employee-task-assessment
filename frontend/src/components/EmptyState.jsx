@@ -1,0 +1,1 @@
+export default function EmptyState({title='No data', message='Nothing to display.'}){return <div className="empty"><h3>{title}</h3><p>{message}</p></div>}
