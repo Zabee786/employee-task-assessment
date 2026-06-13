@@ -3,7 +3,11 @@
 ## Developer Portfolio Link
 # https://mohd-zabee.vercel.app/
 
-# Note - Application is developed in short period. So, there might be few issues & I will be resolving as soon as I got to know. To report any issues you can mail to - mohammedzabeeurrahman@gmail.com
+# Note - 1. Application is developed in short period. So, there might be few issues & I will be resolving as soon as I got to know. To report any issues you can mail to - mohammedzabeeurrahman@gmail.com 
+# 2. Application is deployed in Render for backend & vercel for frontend. As it is free version, application will be bit slow.
+
+# Frontend URL (Use this URL to test application) - https://employee-task-assessment.vercel.app/
+# Backend URL (Deployed backend url integrated with frontend) - https://employee-task-assessment.onrender.com
 A complete full stack assessment project based on the PDF requirements: Spring Boot + Spring Security + JWT backend and React professional UI frontend.
 
 ## Features
@@ -15,7 +19,6 @@ A complete full stack assessment project based on the PDF requirements: Spring B
 - DTO-based REST responses
 - Bean Validation and global exception handling
 - Swagger/OpenAPI documentation
-- H2 database for quick local review
 - Responsive professional React UI
 
 ## Tech Stack
@@ -23,8 +26,8 @@ Backend: Java 17, Spring Boot 3, Spring Security, JWT, Spring Data JPA, H2, Mave
 Frontend: React, Vite, React Router, Axios, custom CSS.
 
 ## Default Credentials
-Admin: `admin@example.com` / `Admin@123`
-Employee: `employee@example.com` / `Employee@123`
+Admin: `admin@gmail.com` / `Admin@123`
+Employee: `employee@gmail.com` / `Employee@123`
 Employee 2: `mohammedzabeeurrahman@gmail.com` / `Zabee@123`
 
 ## Backend Setup
@@ -81,15 +84,14 @@ npm run test:coverage
 {
   "token": "jwt-token-here",
   "role": "ADMIN",
-  "username": "admin@example.com",
+  "username": "admin@gmail.com",
   "userId": 1,
   "name": "Admin User"
 }
 ```
 
-- H2 is used for faster local review.
 - Default users added for adding screenshots in github.
-- Public registration is enabled, but Admin can also create employees.
+- Amin can create employees
 
 ## Screenshots added in GitHub
 1. Login page
@@ -99,3 +101,11 @@ npm run test:coverage
 5. Create task page
 6. Employee my tasks page
 
+# Screenshots of Unit Testing
+Frontend 
+![alt text](image-1.png)
+![alt text](image-2.png)
+
+Backend 
+![alt text](image-3.png)
+![alt text](image-4.png)
