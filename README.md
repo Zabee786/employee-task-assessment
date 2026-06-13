@@ -5,9 +5,13 @@
 
 # Note - 1. Application is developed in short period. So, there might be few issues & I will be resolving as soon as I got to know. To report any issues you can mail to - mohammedzabeeurrahman@gmail.com 
 # 2. Application is deployed in Render for backend & vercel for frontend. As it is free version, application will be bit slow.
+# 3. There might be possibility deployed application might not run while testing that is due to it is deployed in free version and server is not responding. But added all application screenshots.
+# 4. Run application in incognito mode if any issues comes up.
 
 # Frontend URL (Use this URL to test application) - https://employee-task-assessment.vercel.app/
+
 # Backend URL (Deployed backend url integrated with frontend) - https://employee-task-assessment.onrender.com
+
 A complete full stack assessment project based on the PDF requirements: Spring Boot + Spring Security + JWT backend and React professional UI frontend.
 
 ## Features
@@ -101,11 +105,77 @@ npm run test:coverage
 5. Create task page
 6. Employee my tasks page
 
+# Screenshots of Application -
+  1. Admin flow
+  Login Screen & login with Admin credentials
+  ![alt text](image-5.png)
+  Enter the credentials
+  ![alt text](image-6.png)
+  We can see the Admin dashboard screen
+  It contains - 
+  - Employees - All employees list
+  - Tasks - On click shows all tasks
+  - Security - This is just added to show JWT Authentication done. Not clickable
+  ![alt text](image-7.png)
+  Now go to Employee page
+  ![alt text](image-8.png)
+  Note - If trying to delete employee first we need to delete tasks related to that employee otherwise application will not allow to delete.
+  To create a Employee, these are the fields need to be added 
+  ![alt text](image-9.png)
+  Once Name, Email & password entered we can select role from dropdown if its Employee or Admin. Then we can click on save employee.
+  ![alt text](image-10.png)
+  Once we click on save, we can see employee is added
+  ![alt text](image-11.png)
+  Now we can edit Employee details or delete user(delete can be done only no tasksadded to that user).
+  Here I have edited Employee name as "Mohd Zabee Test Edit", once I click on update Employee, we can see it is edited.
+  ![alt text](image-12.png)
+  Now let's navigate to Tasks
+  ![alt text](image-13.png)
+  Click on create task & fill all details
+  ![alt text](image-14.png)
+  Fill all the details & select Employee from dropdown(added both name & email as name can be same)
+  ![alt text](image-15.png)
+  We can see Task is created
+  ![alt text](image-16.png)
+  Once task is completed, we can edit task and make it as completed
+  ![alt text](image-17.png)
+  I have updated task to Done and status is updated now
+  ![alt text](image-18.png)
+
+  2. Employee Flow
+  Use same login screen for Employee login & Enter credentials
+  ![alt text](image-19.png)
+  Employee contains only see My Tasks where he can see all tasks
+  ![alt text](image-20.png)
+  On click of dropdown employee can update status of task
+  ![alt text](image-21.png)
+  Update API will be directly called on dropdown selection it will save & show updated data
+  ![alt text](image-22.png)
+
+
+# Screenhots of Database structure
+  ![alt text](image-23.png)
+  We can see in this screenshot that password is not saved directly but encoded password will be stored.
+  ![alt text](image-24.png)
+
 # Screenshots of Unit Testing
 Frontend 
-![alt text](image-1.png)
-![alt text](image-2.png)
+  ![alt text](image-1.png)
+  ![alt text](image-2.png)
 
 Backend 
-![alt text](image-3.png)
-![alt text](image-4.png)
+  ![alt text](image-3.png)
+  ![alt text](image-4.png)
+
+Deployment Screenshots
+  Frontend - Vercel
+  ![alt text](image-25.png)
+  Deployments 
+  ![alt text](image-26.png)
+  Backend - Render
+  postgresql
+  ![alt text](image-27.png)
+  web service
+  ![alt text](image-28.png)
+  Env variables set in webservice
+  ![alt text](image-29.png)
