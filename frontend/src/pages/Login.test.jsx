@@ -29,13 +29,13 @@ function renderLogin() {
 describe('Login', () => {
   it('submits credentials and redirects admin', async () => {
     api.post.mockResolvedValue({
-      data: { token: 'jwt', role: 'ADMIN', username: 'admin@examgmailple.com', userId: 1, name: 'Admin' },
+      data: { token: 'jwt', role: 'ADMIN', username: 'admin@gmail.com', userId: 1, name: 'Admin' },
     });
     const user = userEvent.setup();
     const { container } = renderLogin();
 
     const inputs = container.querySelectorAll('input[type="email"], input[type="password"]');
-    await user.type(inputs[0], 'admin@example.com');
+    await user.type(inputs[0], 'admin@gmail.com');
     await user.type(inputs[1], 'password');
     await user.click(screen.getByRole('button', { name: 'Login' }));
 
