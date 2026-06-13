@@ -21,7 +21,7 @@ public class SecurityConfig {
       .headers(h -> h.frameOptions(f -> f.disable()))
       .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
       .authorizeHttpRequests(auth -> auth
-        .requestMatchers("/api/auth/**", "/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html", "/h2-console/**").permitAll()
+        .requestMatchers("/api/auth/**", "/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html", "/h2-console/**", "/health").permitAll()
         .requestMatchers(HttpMethod.GET, "/api/me").authenticated()
         .requestMatchers("/api/employees/**").hasRole("ADMIN")
         .requestMatchers(HttpMethod.GET, "/api/tasks/my-tasks").hasRole("EMPLOYEE")

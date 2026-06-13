@@ -13,6 +13,15 @@ import java.io.IOException;
 public class JwtAuthenticationFilter extends OncePerRequestFilter {
   private final JwtService jwtService; private final CustomUserDetailsService userDetailsService;
   public JwtAuthenticationFilter(JwtService jwtService, CustomUserDetailsService uds){ this.jwtService=jwtService; this.userDetailsService=uds; }
+  @Override
+  protected boolean shouldNotFilter(HttpServletRequest request) throws ServletException {
+    String path = request.getServletPath();
+    if (path == null) return false;
+    if (path.equals("/health") || path.startsWith("/api/auth") || path.startsWith("/v3/api-docs") || path.startsWith("/swagger-ui") || path.startsWith("/h2-console")) {
+      return true;
+    }
+    return false;
+  }
   protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response, FilterChain chain) throws ServletException, IOException {
     String header = request.getHeader("Authorization");
     if(header != null && header.startsWith("Bearer ")){
