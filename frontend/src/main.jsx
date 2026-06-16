@@ -11,13 +11,11 @@ import EmployeeForm from './pages/EmployeeForm.jsx';
 import Tasks from './pages/Tasks.jsx';
 import TaskForm from './pages/TaskForm.jsx';
 import MyTasks from './pages/MyTasks.jsx';
-import Unauthorized from './pages/Unauthorized.jsx';
 import './styles/app.css';
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter><AuthProvider><Routes>
     <Route path="/login" element={<Login/>}/>
-    <Route path="/unauthorized" element={<Unauthorized/>}/>
     <Route element={<Layout/>}>
       <Route path="/admin" element={<ProtectedRoute roles={["ADMIN"]}><AdminDashboard/></ProtectedRoute>}/>
       <Route path="/admin/employees" element={<ProtectedRoute roles={["ADMIN"]}><Employees/></ProtectedRoute>}/>

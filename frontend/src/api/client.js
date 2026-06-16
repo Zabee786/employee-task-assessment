@@ -16,7 +16,8 @@ api.interceptors.response.use(
   response => response,
   error => {
     if (error.response?.status === 401) window.location.href = '/login';
-    if (error.response?.status === 403) window.location.href = '/unauthorized';
+    // 403 (forbidden) should send the user to login now that Unauthorized page was removed
+    if (error.response?.status === 403) window.location.href = '/login';
     return Promise.reject(error);
   }
 );
