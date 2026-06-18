@@ -1,6 +1,7 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthProvider } from './context/AuthContext.jsx';
 import ProtectedRoute from './components/ProtectedRoute.jsx';
 import Layout from './components/Layout.jsx';
@@ -27,5 +28,5 @@ createRoot(document.getElementById('root')).render(
       <Route path="/my-tasks" element={<ProtectedRoute roles={["EMPLOYEE"]}><MyTasks/></ProtectedRoute>}/>
     </Route>
     <Route path="*" element={<Navigate to="/login" replace/>}/>
-  </Routes></AuthProvider></BrowserRouter>
+  </Routes></AuthProvider><Analytics/></BrowserRouter>
 );
